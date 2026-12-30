@@ -1,0 +1,12 @@
+#cadre.retro { max-width:768px; }
+.retro #jeu { image-rendering:pixelated; border-radius:4px; background:#000; }
+#dialogue { position:absolute; left:6%; right:6%; bottom:5%; margin:0; padding:.7rem 1rem; background:#000; color:#fff; border:3px solid #e0a526; font:600 clamp(.85rem,2.6vw,1.15rem)/1.4 ui-monospace,monospace; }
+#dialogue[hidden] { display:none; }
+#dialogue::after { content:" ▼ A"; color:#e0a526; }
+#p-autre[hidden] { display:none; }
+#manette { display:none; align-items:center; gap:.8rem; max-width:768px; margin:.5rem auto; }
+#croix { width:150px; height:150px; margin-right:auto; display:grid; grid-template-areas:". h ." "g . d" ". b ."; place-items:center; background:var(--vert); color:#fff; border-radius:50%; font-size:1.4rem; touch-action:none; user-select:none; -webkit-user-select:none; }
+#croix span { pointer-events:none; } #croix span:nth-child(1) { grid-area:h; } #croix span:nth-child(2) { grid-area:g; } #croix span:nth-child(3) { grid-area:d; } #croix span:nth-child(4) { grid-area:b; }
+#manette button { width:74px; height:74px; padding:0; border-radius:50%; font-size:1.4rem; color:#fff; background:var(--rouge); touch-action:none; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; }
+#manette .appui { filter:brightness(1.35); }
+@media (any-pointer:coarse) { #manette { display:flex; } }

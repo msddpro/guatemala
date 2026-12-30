@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Petit jeu de plateforme en 2D dans l'univers maya">
+<title>Jeu : Itzel et les glyphes perdus</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="jeu.css">
+</head>
+<body>
+<header class="petit">
+  <nav aria-label="Navigation principale"><a href="index.html">Accueil du site</a><a href="quete.html">Jeu d'aventure</a><a href="calendrier.html">Calendrier maya</a></nav>
+  <h1>Itzel et les glyphes perdus</h1>
+</header>
+<main>
+  <div id="cadre">
+    <canvas id="jeu" width="640" height="384" role="img" aria-label="Jeu de plateforme"></canvas>
+    <div id="panneau"><h2 id="p-titre"></h2><p id="p-texte"></p><button id="p-bouton" type="button"></button></div>
+  </div>
+  <div id="tactile">
+    <button type="button" data-t="gauche" aria-label="Aller à gauche">◀</button>
+    <button type="button" data-t="droite" aria-label="Aller à droite">▶</button>
+    <button type="button" data-t="saut" aria-label="Sauter">Saut</button>
+  </div>
+  <p class="outils"><button type="button" id="pause">Pause</button> <button type="button" id="son" aria-pressed="false">Son : non</button></p>
+  <section>
+    <h2>Comment jouer</h2>
+    <ul>
+      <li><strong>Clavier</strong> : flèches (ou Q et D) pour marcher, espace ou flèche haut pour sauter, P pour la pause. Un appui long fait sauter plus haut.</li>
+      <li><strong>Téléphone</strong> : boutons sous l'écran de jeu.</li>
+      <li>Ramassez les fèves de <strong>cacao</strong> (10 points) et les 3 <strong>glyphes</strong> de chaque niveau (100 points).</li>
+      <li>Sautez sur les <strong>serpents</strong> et les <strong>jaguars</strong> pour les faire fuir (50 points). Évitez les pointes, la lave et les trous.</li>
+      <li>Une <strong>stèle</strong> enregistre votre position. Atteignez la porte de la pyramide pour finir le niveau.</li>
+    </ul>
+    <p>Meilleur score : <strong id="record">0</strong></p>
+    <p class="note">Aventure imaginaire, inspirée des paysages et de l'art mayas. Glyphes des jours : Ekwoman, domaine public, Wikimedia Commons.</p>
+  </section>
+</main>
+<script src="jeu-moteur.js"></script>
+<script src="jeu.js"></script>
+</body>
+</html>

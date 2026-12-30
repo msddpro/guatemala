@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aventure rétro vue de dessus, inspirée du Popol Vuh">
+<title>Jeu : La quête du soleil de jade</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="jeu.css">
+<link rel="stylesheet" href="quete.css">
+</head>
+<body>
+<header class="petit">
+  <nav aria-label="Navigation principale"><a href="index.html">Accueil du site</a><a href="jeu.html">Jeu de plateforme</a><a href="calendrier.html">Calendrier maya</a></nav>
+  <h1>La quête du soleil de jade</h1>
+</header>
+<main>
+  <div id="cadre" class="retro">
+    <canvas id="jeu" width="768" height="624" role="img" aria-label="Jeu d'aventure vu de dessus"></canvas>
+    <p id="dialogue" role="status" hidden></p>
+    <div id="panneau"><h2 id="p-titre"></h2><p id="p-texte"></p><div><button id="p-bouton" type="button"></button> <button id="p-autre" type="button"></button></div></div>
+  </div>
+  <div id="manette">
+    <div id="croix" aria-label="Croix directionnelle"><span>▲</span><span>◀</span><span>▶</span><span>▼</span></div>
+    <button type="button" data-t="b" aria-label="B : sarbacane">B</button><button type="button" data-t="a" aria-label="A : épée">A</button>
+  </div>
+  <p class="outils"><button type="button" id="pause">Pause</button> <button type="button" id="son" aria-pressed="false">Son : non</button></p>
+  <section>
+    <h2>Comment jouer</h2>
+    <ul>
+      <li><strong>Marcher</strong> : flèches, ZQSD ou WASD.</li>
+      <li><strong>A (épée, fermer un message)</strong> : espace ou J. <strong>B (sarbacane)</strong> : B ou K. <strong>Pause</strong> : P.</li>
+      <li>Au début, parlez à l'ancienne en vous approchant d'elle : elle vous donne l'épée.</li>
+      <li>Une <strong>clé</strong> ouvre une porte à serrure. Une porte à <strong>crâne</strong> s'ouvre quand la salle est vidée. Une porte à <strong>œil</strong> s'ouvre avec une fléchette.</li>
+      <li>La progression est enregistrée dans ce navigateur. Après une défaite, vous repartez de l'entrée sans rien perdre.</li>
+    </ul>
+    <details><summary>Besoin d'aide ? (révèle la solution)</summary>
+      <ol>
+        <li>Prenez l'épée, puis allez au temple de l'est : deux salles à droite, puis une vers le nord.</li>
+        <li>Dans le temple, videz les salles à gauche et à droite de l'entrée pour obtenir deux clés.</li>
+        <li>La sarbacane est à gauche de la salle centrale. Tirez ensuite sur l'œil au nord.</li>
+        <li>Depuis le marché, au nord du départ, ouvrez la porte à l'œil, puis allez à gauche.</li>
+        <li>Vucub Caquix ne craint l'épée qu'après avoir reçu une fléchette.</li>
+      </ol>
+    </details>
+    <p class="note">Aventure imaginaire. Camazotz et Vucub Caquix viennent du <em>Popol Vuh</em>, où les jumeaux héroïques blessent Vucub Caquix à la sarbacane. Le reste de l'histoire est inventé.</p>
+  </section>
+</main>
+<script src="quete-moteur.js"></script>
+<script src="quete-dessins.js"></script>
+<script src="quete.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="81"
+   height="81"
+   viewBox="0 0 81 81">
+	<path
+   d="m 32.509328,5.3199153 15.981343,0 C 63.952429,6.3495763 76.023306,17.905623 76.709747,33.538991 l 0,16.152951 C 76.023306,65.66853 64.124039,76.881357 48.490671,77.911018 l -15.981343,0 C 16.87596,77.224577 5.6631343,65.49692 4.2902529,49.691942 l 0,-16.152951 C 5.4915241,17.905623 16.87596,6.006356 32.509328,5.3199153 z"
+   style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-opacity:1;stroke-dashoffset:0" /><path
+   d="m 33.70793,10.764248 13.58414,0 c 13.288364,0 23.986216,10.697852 23.986216,23.986215 l 0,13.730008 c 0,13.288363 -10.697852,23.986215 -23.986216,23.986215 l -13.58414,0 c -13.288364,0 -23.9862159,-10.697852 -23.9862159,-23.986215 l 0,-13.730008 c 0,-13.288363 10.6978519,-23.986215 23.9862159,-23.986215 z"
+   style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-opacity:1;stroke-dashoffset:0" /><path
+   d="M 36.603025,47.475 V 11.983 47.475 z m 0.375,-34.892"
+   style="fill:none;stroke:#000000;stroke-width:1.46850002;stroke-miterlimit:10" /><path
+   d="m 58.095274,57.822777 a 17.595274,10.557164 0 0 1 -35.190548,0 17.595274,10.557164 0 1 1 35.190548,0 z"
+   style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" /><path
+   d="m 45.596562,56.123924 a 5.096562,3.7617482 0 0 1 -10.193124,0 5.096562,3.7617482 0 1 1 10.193124,0 z"
+   style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" /><path
+   d="M 44.025025,47.286 V 12.09 47.286 z m 0.375,-34.602"
+   style="fill:none;stroke:#000000;stroke-width:1.46239996;stroke-miterlimit:10" /><path
+   d="m 29.516949,34.064618 a 3.4322035,3.4322035 0 0 1 -6.864407,0 3.4322035,3.4322035 0 1 1 6.864407,0 z"
+   id="path2957"
+   style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" /><use
+   transform="translate(28.830509,0)"
+   id="use3731"
+   x="0"
+   y="0"
+   width="81"
+   height="81"
+   xlink:href="#path2957" /></svg>

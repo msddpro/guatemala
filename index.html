@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Plantes, spiritualité maya et langue k'iche' du Guatemala">
+<title>Guatemala : plantes, spiritualité et langue k'iche'</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Navigation principale"><a href="#plantes">Plantes</a><a href="#guides">Guides spirituels</a><a href="#rois">Rois mayas</a><a href="#volcans">Volcans</a><a href="calendrier.html">Calendrier maya</a><a href="jeu.html">Jeu de plateforme</a><a href="quete.html">Jeu d'aventure</a><a href="#lieux">Lieux</a><a href="#dictionnaire">Dictionnaire</a></nav>
+  <h1>Guatemala</h1>
+  <p>Des forêts de nuages au calendrier maya : flore, spiritualité et langue k'iche'.</p>
+</header>
+<main>
+  <section id="plantes">
+    <h2>Plantes</h2>
+    <div class="filtres">
+      <label>Rechercher <input id="q-plantes" type="search" placeholder="ceiba, maïs…"></label>
+      <label>Catégorie <select id="categorie"><option value="">Toutes</option></select></label>
+    </div>
+    <p id="n-plantes" class="compte" aria-live="polite"></p>
+    <div id="liste-plantes" class="grille"></div>
+    <p class="note">Les usages médicinaux sont cités à titre culturel et ne constituent pas un avis médical.</p>
+  </section>
+  <section id="guides">
+    <h2>Guides spirituels mayas</h2>
+    <div id="liste-guides" class="grille"></div>
+    <h3>Les 20 nawales du Cholq'ij</h3>
+    <p>Le calendrier sacré de 260 jours combine 13 nombres et 20 signes de jours.</p>
+    <ul id="liste-nawales" class="nawales"></ul>
+  </section>
+  <section id="rois">
+    <h2>Rois et reines mayas</h2>
+    <p>Il n'y a jamais eu d'empire maya unique, mais des cités rivales, au Guatemala et dans les pays voisins. Leur souverain portait le titre d'<em>ajaw</em>.</p>
+    <div class="filtres">
+      <label>Rechercher <input id="q-rois" type="search" placeholder="Pakal, Calakmul…"></label>
+      <label>Cité <select id="cite"><option value="">Toutes</option></select></label>
+    </div>
+    <p id="n-rois" class="compte" aria-live="polite"></p>
+    <div id="liste-rois" class="grille"></div>
+    <p class="note">Sélection non exhaustive. Dates après J.-C., variables selon les spécialistes ; « v. » signifie « vers ».</p>
+  </section>
+  <section id="volcans">
+    <h2>Volcans</h2>
+    <div class="filtres">
+      <label>Rechercher <input id="q-volcans" type="search" placeholder="Fuego, lac de cratère…"></label>
+      <label>Département <select id="departement"><option value="">Tous</option></select></label>
+    </div>
+    <p id="n-volcans" class="compte" aria-live="polite"></p>
+    <div id="liste-volcans" class="grille"></div>
+    <p class="note">Principaux volcans, liste non exhaustive. Altitudes approximatives, à vérifier surtout pour le sud-est. Avant une ascension, consultez l'INSIVUMEH et la CONRED : cette page n'indique pas l'activité en cours.</p>
+  </section>
+  <section id="lieux">
+    <h2>Lieux importants</h2>
+    <div id="liste-lieux" class="grille"></div>
+  </section>
+  <section id="dictionnaire">
+    <h2>Dictionnaire k'iche' – espagnol</h2>
+    <p class="note">Formes générales du k'iche', non vérifiées avec des locuteurs de Chichicastenango. À faire relire avant tout usage pédagogique.</p>
+    <div class="filtres">
+      <label>Rechercher <input id="q-dico" type="search" placeholder="agua, ja'…"></label>
+      <label>Thème <select id="theme"><option value="">Tous</option></select></label>
+    </div>
+    <p id="n-dico" class="compte" aria-live="polite"></p>
+    <div class="tableau"><table><thead><tr><th scope="col">K'iche'</th><th scope="col">Espagnol</th><th scope="col">Thème</th></tr></thead><tbody id="liste-dico"></tbody></table></div>
+  </section>
+</main>
+<footer>Contenu d'introduction, à vérifier avant publication.</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

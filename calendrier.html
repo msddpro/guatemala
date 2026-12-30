@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Convertir une date grégorienne en date maya, et inversement">
+<title>Calendrier maya : convertisseur et roues</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="calendrier.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Navigation principale"><a href="index.html">Accueil du site</a><a href="jeu.html">Jeu de plateforme</a><a href="quete.html">Jeu d'aventure</a></nav>
+  <h1>Calendrier maya</h1>
+  <p>Choisissez une date dans un calendrier : l'autre se met à jour, et les roues tournent.</p>
+</header>
+<main>
+  <section class="formulaires">
+    <form id="f-greg" class="carte">
+      <h2>Date grégorienne</h2>
+      <div class="champs">
+        <label>Jour <input id="g-j" type="number" min="1" max="31" required></label>
+        <label>Mois <select id="g-m"></select></label>
+        <label>Année <input id="g-a" type="number" min="1" max="4772" required></label>
+        <label>Ère <select id="g-ere"><option value="1">apr. J.-C.</option><option value="-1">av. J.-C.</option></select></label>
+      </div>
+      <button>Trouver la date maya</button>
+      <button type="button" id="aujourdhui" class="discret">Aujourd'hui</button>
+    </form>
+    <form id="f-long" class="carte">
+      <h2>Compte long maya</h2>
+      <div class="champs cinq" id="long"></div>
+      <button>Trouver la date grégorienne</button>
+    </form>
+    <form id="f-cr" class="carte">
+      <h2>Tzolk'in et Haab'</h2>
+      <div class="champs">
+        <label>Nombre <select id="c-num"></select></label>
+        <label>Jour <select id="c-jour"></select></label>
+        <label>Jour du mois <select id="c-jm"></select></label>
+        <label>Mois <select id="c-mois"></select></label>
+      </div>
+      <button>Trouver les dates</button>
+      <p>Cette combinaison revient tous les 52 ans environ : plusieurs dates sont proposées.</p>
+      <label id="choix-bloc" hidden>Dates correspondantes <select id="choix"></select></label>
+    </form>
+  </section>
+  <p id="erreur" class="note" role="alert" hidden></p>
+  <section>
+    <h2>Résultat</h2>
+    <div id="resultat" aria-live="polite">
+      <p class="grande" id="r-greg"></p>
+      <p class="grande maya" id="r-maya"></p>
+      <p id="r-detail"></p>
+    </div>
+    <div class="glyphes">
+      <figure><div id="b-num" class="barres"></div><img id="i-jour" alt=""><figcaption id="l-jour"></figcaption></figure>
+      <figure><div id="b-jm" class="barres"></div><img id="i-mois" alt=""><figcaption id="l-mois"></figcaption></figure>
+    </div>
+    <div class="pas">
+      <button type="button" data-pas="-20">− 20 jours</button><button type="button" data-pas="-1">− 1 jour</button>
+      <button type="button" data-pas="1">+ 1 jour</button><button type="button" data-pas="20">+ 20 jours</button>
+    </div>
+    <h3>Les roues</h3>
+    <p>À gauche, le Tzolk'in : 13 nombres au centre, 20 jours autour. À droite, le Haab' : 18 mois de 20 jours, plus Wayeb (5 jours). La date se lit au repère rouge.</p>
+    <div class="roues"><svg id="tzolkin" viewBox="-300 -330 600 640" role="img"></svg><svg id="haab" viewBox="-300 -330 600 640" role="img"></svg></div>
+  </section>
+  <section>
+    <h2>À savoir</h2>
+    <p class="note">Le calcul utilise la corrélation GMT (584283), la plus courante : 13.0.0.0.0 correspond au 21 décembre 2012. D'autres corrélations décalent les dates, souvent de deux jours. Les dates anciennes sont en grégorien prolongé, et non en calendrier julien.</p>
+    <p>Dates acceptées : du 11 août 3114 av. J.-C. au 12 octobre 4772. Les noms des jours sont en maya yucatèque, avec leur équivalent k'iche'.</p>
+    <p>Glyphes (domaine public, Wikimedia Commons) : jours par Ekwoman, mois d'après Sylvanus G. Morley.</p>
+  </section>
+</main>
+<script src="calcul-maya.js"></script>
+<script src="calendrier.js"></script>
+</body>
+</html>
